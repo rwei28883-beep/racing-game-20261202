@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Coast Grand Prix — a 3-lap top-down racer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #10151b; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; background: #3f8f3a; border-radius: 6px; }
+  #hint {
+    position: fixed; left: 0; right: 0; bottom: 10px; text-align: center;
+    color: #8fa3b5; font: 13px sans-serif; pointer-events: none;
+    text-shadow: 0 1px 2px #000;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<div id="hint">↑ / W accelerate &nbsp;•&nbsp; ← → / A D steer &nbsp;•&nbsp; ↓ / S brake &nbsp;•&nbsp; R restart &nbsp;•&nbsp; 3 laps, 5 cars, first across the line wins</div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
